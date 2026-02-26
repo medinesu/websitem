@@ -1,0 +1,60 @@
+.starry-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.star {
+    position: absolute;
+    border-radius: 50%;
+    background: #ffffff;
+    animation: twinkle ease-in-out infinite alternate;
+}
+
+.glow-star {
+    width: 3px !important;
+    height: 3px !important;
+    opacity: 0.9 !important;
+    background: radial-gradient(circle, #ffffff 0%, #00DBFF 40%, transparent 70%) !important;
+    box-shadow:
+        0 0 4px 1px rgba(0, 219, 255, 0.4),
+        0 0 10px 2px rgba(0, 219, 255, 0.2),
+        0 0 20px 4px rgba(107, 33, 168, 0.1);
+    animation: twinkleGlow 3s ease-in-out infinite alternate;
+}
+
+@keyframes twinkle {
+    0% {
+        opacity: 0.1;
+        transform: scale(0.8);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1.2);
+    }
+}
+
+@keyframes twinkleGlow {
+    0% {
+        opacity: 0.3;
+        transform: scale(0.8);
+        box-shadow:
+            0 0 4px 1px rgba(0, 219, 255, 0.2),
+            0 0 8px 2px rgba(0, 219, 255, 0.1);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1.4);
+        box-shadow:
+            0 0 6px 2px rgba(0, 219, 255, 0.6),
+            0 0 15px 4px rgba(0, 219, 255, 0.3),
+            0 0 30px 8px rgba(107, 33, 168, 0.15);
+    }
+}

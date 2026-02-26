@@ -1,0 +1,77 @@
+{
+    "nav": {
+        "home": "Ana Sayfa",
+        "about": "Hakkımda",
+        "skills": "Yetenekler",
+        "contact": "İletişim"
+    },
+    "hero": {
+        "greeting": "Merhaba, ben",
+        "name": "Medine Sultan",
+        "title": "Bilgisayar Mühendisliği Öğrencisi",
+        "tagline": "Backend geliştirme ve yapay zeka teknolojilerine tutkuyla bağlı, disiplin ve modern mühendislik ilkeleriyle zarif çözümler üreten bir mühendis adayı.",
+        "cta_contact": "İletişime Geç",
+        "scroll": "Aşağı Kaydır"
+    },
+    "about": {
+        "title": "Hakkımda",
+        "subtitle": "Beni tanıyın",
+        "description": "Yazılım geliştirme alanında kendini sürekli geliştirmeye odaklanan ikinci sınıf Bilgisayar Mühendisliği öğrencisiyim. Özellikle backend geliştirme ve yapay zeka teknolojileriyle ilgileniyorum.",
+        "description2": "Java, Python ve C programlama dillerini kullanarak çeşitli projeler geliştirmenin yanı sıra HTML, CSS ve JavaScript ile temel düzeyde web uygulamaları oluşturma üzerine çalışıyorum. SQL konusunda yetkinim. Algoritma ve veri yapıları bilgimi geliştirerek problem çözme becerilerimi artırmayı hedefliyorum.",
+        "description3": "Mevcut hedefim, yazılım geliştirme süreçlerine aktif olarak katılabileceğim ve teknik bilgimi gerçek dünya problemlerine uygulayabileceğim projeler üretmektir. Uzun vadede, yüksek performanslı ve ölçeklenebilir sistemler geliştiren bir yazılım mühendisi olmayı hedefliyorum."
+    },
+    "skills": {
+        "title": "Yetenekler ve Uzmanlık",
+        "subtitle": "Çalıştığım teknolojiler",
+        "categories": {
+            "frontend": "Frontend Geliştirme",
+            "backend": "Backend Geliştirme",
+            "database": "Veritabanları",
+            "languages": "Programlama Dilleri",
+            "soft": "Sosyal Beceriler"
+        }
+    },
+    "contact": {
+        "title": "İletişime Geçin",
+        "subtitle": "Birlikte harika şeyler inşa edelim",
+        "form": {
+            "name": "Ad Soyad",
+            "email": "E-posta Adresi",
+            "subject": "Konu",
+            "message": "Mesajınız",
+            "send": "Mesaj Gönder",
+            "sending": "Gönderiliyor...",
+            "success": "Mesaj başarıyla gönderildi!",
+            "error": "Mesaj gönderilemedi. Lütfen tekrar deneyin."
+        },
+        "info": {
+            "email": "E-posta",
+            "location": "Konum",
+            "phone": "Telefon"
+        }
+    },
+    "feedback": {
+        "title": "Geri Bildirim Paneli",
+        "subtitle": "Düşüncelerinizi paylaşın",
+        "form": {
+            "name": "Adınız",
+            "email": "E-postanız",
+            "type": "Geri Bildirim Türü",
+            "types": {
+                "general": "Genel",
+                "suggestion": "Öneri",
+                "bug": "Hata Bildirimi",
+                "compliment": "Övgü"
+            },
+            "message": "Geri Bildiriminiz",
+            "submit": "Geri Bildirim Gönder",
+            "submitting": "Gönderiliyor...",
+            "success": "Geri bildiriminiz için teşekkürler!",
+            "error": "Geri bildirim gönderilemedi. Lütfen tekrar deneyin."
+        }
+    },
+    "footer": {
+        "rights": "Tüm hakları saklıdır.",
+        "built": "Tutku ve hassasiyetle inşa edildi."
+    }
+}

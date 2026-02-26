@@ -1,0 +1,77 @@
+{
+    "nav": {
+        "home": "Home",
+        "about": "About",
+        "skills": "Skills",
+        "contact": "Contact"
+    },
+    "hero": {
+        "greeting": "Hello, I am",
+        "name": "Medine Sultan",
+        "title": "Computer Engineering Student",
+        "tagline": "Passionate about backend development and artificial intelligence, building elegant solutions with discipline and modern engineering principles.",
+        "cta_contact": "Get In Touch",
+        "scroll": "Scroll Down"
+    },
+    "about": {
+        "title": "About Me",
+        "subtitle": "Get to know me",
+        "description": "I am a second-year Computer Engineering student who is continuously focused on improving myself in the field of software development. I am particularly interested in backend development and artificial intelligence technologies.",
+        "description2": "In addition to developing various projects using Java, Python, and C programming languages, I am working on building basic-level web applications using HTML, CSS, and JavaScript. I am proficient in SQL. I aim to enhance my problem-solving skills by improving my knowledge of algorithms and data structures.",
+        "description3": "My current goal is to produce projects in which I can actively participate in software development processes and apply my technical knowledge to real-world problems. In the long term, I aspire to become a software engineer who develops high-performance and scalable systems."
+    },
+    "skills": {
+        "title": "Skills & Expertise",
+        "subtitle": "Technologies I work with",
+        "categories": {
+            "frontend": "Frontend Development",
+            "backend": "Backend Development",
+            "database": "Databases",
+            "languages": "Programming Languages",
+            "soft": "Social Skills"
+        }
+    },
+    "contact": {
+        "title": "Get In Touch",
+        "subtitle": "Let's build something great together",
+        "form": {
+            "name": "Full Name",
+            "email": "Email Address",
+            "subject": "Subject",
+            "message": "Your Message",
+            "send": "Send Message",
+            "sending": "Sending...",
+            "success": "Message sent successfully!",
+            "error": "Failed to send message. Please try again."
+        },
+        "info": {
+            "email": "Email",
+            "location": "Location",
+            "phone": "Phone"
+        }
+    },
+    "feedback": {
+        "title": "Feedback Panel",
+        "subtitle": "Share your thoughts",
+        "form": {
+            "name": "Your Name",
+            "email": "Your Email",
+            "type": "Feedback Type",
+            "types": {
+                "general": "General",
+                "suggestion": "Suggestion",
+                "bug": "Bug Report",
+                "compliment": "Compliment"
+            },
+            "message": "Your Feedback",
+            "submit": "Submit Feedback",
+            "submitting": "Submitting...",
+            "success": "Thank you for your feedback!",
+            "error": "Failed to submit feedback. Please try again."
+        }
+    },
+    "footer": {
+        "rights": "All rights reserved.",
+        "built": "Built with passion and precision."
+    }
+}

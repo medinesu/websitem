@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Medine Sultan — Computer Engineer Portfolio. Explore projects, skills, and get in touch." />
+  <title>Medine Sultan | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='28' font-size='28'%3E💎%3C/text%3E%3C/svg%3E" />
+</head>
+
+<body>
+  <!-- Custom Cursor -->
+  <div id="cursor-dot" class="cursor-dot"></div>
+  <div id="cursor-ring" class="cursor-ring"></div>
+
+  <!-- Three.js Canvas -->
+  <canvas id="three-canvas"></canvas>
+
+  <!-- Navigation -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <svg class="logo-svg" viewBox="0 0 60 30" width="60" height="30">
+          <text x="0" y="24" class="logo-text">MS</text>
+        </svg>
+      </a>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul id="nav-menu" class="nav-menu">
+        <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ═══════════════ HOME ═══════════════ -->
+  <section id="home" class="section hero-section">
+    <div class="container hero-content">
+      <div class="hero-badge anim-reveal">
+        <svg class="icon-svg icon-wave" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+          stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M2 12c.6-.5 1.2-1 2.5-1s2 1 3.5 1 2-1 3.5-1 2 1 3.5 1 2-1 3.5-1 1.9.5 2.5 1" />
+          <path d="M2 7c.6-.5 1.2-1 2.5-1s2 1 3.5 1 2-1 3.5-1 2 1 3.5 1 2-1 3.5-1 1.9.5 2.5 1" />
+          <path d="M2 17c.6-.5 1.2-1 2.5-1s2 1 3.5 1 2-1 3.5-1 2 1 3.5 1 2-1 3.5-1 1.9.5 2.5 1" />
+        </svg>
+        <span>Welcome to my portfolio</span>
+      </div>
+      <h1 class="hero-title anim-reveal">
+        <span class="line">Hi, I'm</span>
+        <span class="line gradient-text" id="typewriter-name">Medine Sultan</span>
+      </h1>
+      <p class="hero-subtitle anim-reveal">Computer Engineer</p>
+      <p class="hero-desc anim-reveal">Crafting elegant digital solutions with clean code and modern architecture.</p>
+      <div class="hero-cta anim-reveal">
+        <a href="#projects" class="btn btn-primary">
+          <svg class="icon-svg" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 3v18" />
+            <path d="M18 9l-6-6-6 6" />
+            <path d="M18 21H6" />
+            <rect x="3" y="11" width="18" height="10" rx="2" />
+          </svg>
+          View Projects
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <svg class="icon-svg" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+            <polyline points="22,6 12,13 2,6" />
+          </svg>
+          Contact Me
+        </a>
+      </div>
+      <div class="hero-scroll-indicator anim-reveal">
+        <div class="scroll-line"></div>
+        <span>Scroll Down</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ ABOUT ═══════════════ -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <h2 class="section-title anim-reveal">
+        <svg class="icon-svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+          stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+          <circle cx="12" cy="7" r="4" />
+        </svg>
+        About Me
+      </h2>
+      <div class="about-grid">
+        <div class="about-text anim-reveal">
+          <p>I am a passionate <strong>Computer Engineer</strong> dedicated to continuous self-improvement and technical
+            excellence. With a strong foundation in software architecture, system design, and modern development
+            practices, I transform complex challenges into elegant, scalable solutions.</p>
+          <p>My engineering philosophy is rooted in discipline, clean code principles, and a relentless pursuit of
+            knowledge. I believe in building systems that are not only functional but also maintainable, performant, and
+            future-proof.</p>
+          <div class="about-stats">
+            <div class="stat-card anim-reveal">
+              <span class="stat-number" data-count="3">0</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat-card anim-reveal">
+              <span class="stat-number" data-count="20">0</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat-card anim-reveal">
+              <span class="stat-number" data-count="15">0</span>
+              <span class="stat-label">Technologies</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-terminal anim-reveal">
+          <div class="terminal">
+            <div class="terminal-header">
+              <div class="terminal-dots">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <span class="terminal-title">medine@portfolio:~</span>
+            </div>
+            <div class="terminal-body" id="terminal-body">
+              <div class="terminal-line">
+                <span class="terminal-prompt">$</span>
+                <span class="terminal-text typing-anim">welcome --to my portfolio</span>
+              </div>
+              <div class="terminal-line output">
+                <span>Type <strong>'help'</strong> to see available commands</span>
+              </div>
+            </div>
+            <div class="terminal-input-line">
+              <span class="terminal-prompt">$</span>
+              <input type="text" id="terminal-input" class="terminal-input" placeholder="Type a command..."
+                autocomplete="off" spellcheck="false" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ SKILLS ═══════════════ -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <h2 class="section-title anim-reveal">
+        <svg class="icon-svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+          stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="16 18 22 12 16 6" />
+          <polyline points="8 6 2 12 8 18" />
+        </svg>
+        Skills & Technologies
+      </h2>
+      <p class="section-subtitle anim-reveal">Interactive technology network — hover over nodes to explore connections
+      </p>
+      <canvas id="skills-canvas" class="skills-canvas"></canvas>
+    </div>
+  </section>
+
+  <!-- ═══════════════ PROJECTS ═══════════════ -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <h2 class="section-title anim-reveal">
+        <svg class="icon-svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+          stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z" />
+        </svg>
+        Projects
+      </h2>
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <a href="https://github.com/medinesu/Java-OOP-Mini-Projects" target="_blank" rel="noopener noreferrer"
+          class="project-card anim-reveal" data-tilt>
+          <div class="project-image">
+            <img src="/assets/project-java.webp" alt="Java OOP Mini Projects" loading="lazy" />
+            <div class="project-overlay">
+              <svg class="icon-svg github-icon" viewBox="0 0 24 24" width="32" height="32" fill="none"
+                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+              </svg>
+              <span>View on GitHub</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">
+              Java OOP Mini Projects
+              <svg class="icon-svg arrow-icon" viewBox="0 0 24 24" width="18" height="18" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="7" y1="17" x2="17" y2="7" />
+                <polyline points="7 7 17 7 17 17" />
+              </svg>
+            </h3>
+            <p class="project-desc">While learning the Java programming language, I improved myself by writing these
+              mini projects. Although they may seem short and simple, they have been effective and highly beneficial for
+              my development.</p>
+            <div class="project-tags">
+              <span class="tag">Java</span>
+              <span class="tag">OOP</span>
+              <span class="tag">Learning</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Project 2 -->
+        <a href="https://github.com/medinesu/C-Programming-Homeworks" target="_blank" rel="noopener noreferrer"
+          class="project-card anim-reveal" data-tilt>
+          <div class="project-image">
+            <img src="/assets/project-c.webp" alt="C Programming Homeworks" loading="lazy" />
+            <div class="project-overlay">
+              <svg class="icon-svg github-icon" viewBox="0 0 24 24" width="32" height="32" fill="none"
+                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+              </svg>
+              <span>View on GitHub</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">
+              C Programming Homeworks
+              <svg class="icon-svg arrow-icon" viewBox="0 0 24 24" width="18" height="18" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="7" y1="17" x2="17" y2="7" />
+                <polyline points="7 7 17 7 17 17" />
+              </svg>
+            </h3>
+            <p class="project-desc">These are the codes I wrote based on the assignments given by my university within
+              the scope of the C programming language.</p>
+            <div class="project-tags">
+              <span class="tag">C</span>
+              <span class="tag">University</span>
+              <span class="tag">Algorithms</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ CONTACT ═══════════════ -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <h2 class="section-title anim-reveal">
+        <svg class="icon-svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+          stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+          <polyline points="22,6 12,13 2,6" />
+        </svg>
+        Get In Touch
+      </h2>
+      <p class="section-subtitle anim-reveal">Have a project in mind or want to say hi? Drop me a message!</p>
+      <div class="contact-grid">
+        <form id="contact-form" class="contact-form anim-reveal">
+          <div class="form-group">
+            <label for="contact-name">Name</label>
+            <input type="text" id="contact-name" name="name" required placeholder="Your name" />
+          </div>
+          <div class="form-group">
+            <label for="contact-email">Email</label>
+            <input type="email" id="contact-email" name="email" required placeholder="your@email.com" />
+          </div>
+          <div class="form-group">
+            <label for="contact-subject">Subject</label>
+            <input type="text" id="contact-subject" name="subject" required placeholder="What's this about?" />
+          </div>
+          <div class="form-group">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="content" rows="5" required placeholder="Your message..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-submit" id="contact-submit">
+            <svg class="icon-svg" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="22" y1="2" x2="11" y2="13" />
+              <polygon points="22 2 15 22 11 13 2 9 22 2" />
+            </svg>
+            Send Message
+          </button>
+          <div id="form-status" class="form-status"></div>
+        </form>
+        <div class="contact-info anim-reveal">
+          <div class="info-card">
+            <svg class="icon-svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            <div>
+              <h4>Location</h4>
+              <p>Istanbul, Turkey</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <svg class="icon-svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+              <polyline points="22,6 12,13 2,6" />
+            </svg>
+            <div>
+              <h4>Email</h4>
+              <p>hello@medinesultan.dev</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <svg class="icon-svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+              stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+            <div>
+              <h4>GitHub</h4>
+              <p>github.com/medinesu</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Medine Sultan. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="https://github.com/medinesu" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path
+              d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+          </svg>
+        </a>
+        <a href="https://linkedin.com/in/medinesultan" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+            <rect x="2" y="9" width="4" height="12" />
+            <circle cx="4" cy="4" r="2" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

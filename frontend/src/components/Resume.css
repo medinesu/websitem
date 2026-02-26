@@ -1,0 +1,46 @@
+.resume-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.resume-icon {
+    width: 100px;
+    height: 100px;
+    border-radius: var(--radius-lg);
+    background: linear-gradient(135deg, rgba(58, 134, 255, 0.15), rgba(100, 255, 218, 0.1));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+    color: var(--neon-highlight);
+    margin-bottom: var(--space-xl);
+    border: 1px solid var(--glass-border);
+}
+
+.resume-content p {
+    margin-bottom: var(--space-xl);
+    font-size: 1.05rem;
+}
+
+.resume-buttons {
+    display: flex;
+    gap: var(--space-md);
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+@media (max-width: 480px) {
+    .resume-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .resume-buttons .btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
